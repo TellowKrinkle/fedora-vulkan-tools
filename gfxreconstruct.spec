@@ -1,14 +1,13 @@
 %undefine _cmake_shared_libs
 
 Name:           gfxreconstruct
-Version:        1.4.363.0
+Version:        1.4.370.0
 Release:        1%{?dist}
 Summary:        Vulkan API Capture and Replay Tools
 
 License:        MIT
 URL:            https://github.com/LunarG/gfxreconstruct
 Source0:        %{url}/archive/vulkan-sdk-%{version}/gfxreconstruct-vulkan-sdk-%{version}.tar.gz
-Source1:        https://github.com/KhronosGroup/SPIRV-Reflect/archive/vulkan-sdk-%{version}/SPIRV-Reflect-vulkan-sdk-%{version}.tar.gz
 
 BuildRequires:  g++
 BuildRequires:  cmake
@@ -38,7 +37,7 @@ Summary:        Development files for %{name}
 
 %prep
 %autosetup -n gfxreconstruct-vulkan-sdk-%{version}
-tar -C external/SPIRV-Reflect --strip-components=1 -xf %{SOURCE1}
+rm cmake/Find{LZ4,ZLIB,ZSTD}.cmake
 mkdir -p external/Vulkan-Headers/include
 mkdir -p external/SPIRV-Headers/include
 mkdir -p external/OpenXR-SDK/include

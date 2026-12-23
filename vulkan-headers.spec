@@ -1,7 +1,7 @@
-%global is_sdk 0
+%global is_sdk 1
 %global __python %{__python3}
 Name:           vulkan-headers-latest
-Version:        1.4.369
+Version:        1.4.370.0
 Release:        %autorelease
 Summary:        Vulkan Header files and API registry
 

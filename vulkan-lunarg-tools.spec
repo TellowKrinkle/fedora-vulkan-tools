@@ -1,7 +1,7 @@
-%global is_sdk 0
+%global is_sdk 1
 
 Name:           vulkan-lunarg-tools
-Version:        1.4.369
+Version:        1.4.370.0
 Release:        1%{?dist}
 Summary:        LunarG Vulkan tools
 
